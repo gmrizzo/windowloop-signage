@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  texture_view statt surface_view: Die Video-Hardware-Ebene des MediaTek-Chips kann nicht drehen.
+  Mit SurfaceView erschien das Video im Hochkant-Betrieb ungedreht und gestreckt. TextureView wird von
+  der GPU mit der übrigen Oberfläche gedreht.
+-->
+<androidx.media3.ui.PlayerView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="false"
+    app:surface_type="texture_view"
+    app:resize_mode="fit"
+    app:use_controller="false"
+    app:shutter_background_color="#000000"
+    app:keep_content_on_player_reset="true" />

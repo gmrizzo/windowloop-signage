@@ -1,0 +1,33 @@
+# Allowlist: ignore everything, then re-include only what is meant to be published.
+# Private files (credentials, keystores, device backups, personal notes) can therefore
+# never be committed by accident, even if they are added to this folder later.
+/*
+
+!/.gitignore
+!/README.md
+!/LICENSE
+!/kiosk.py
+!/kiosk.env.example
+!/nas.env.example
+!/docs/
+!/kiosk-player/
+
+# Inside the published folders: never commit secrets or build output
+kiosk.env
+nas.env
+*.env
+!*.env.example
+keystore.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+*.idsig
+local.properties
+.gradle/
+build/
+.idea/
+*.iml
+.kotlin/
+.DS_Store
+__pycache__/

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Einzige Befugnis: Bildschirm sperren/ausschalten (DevicePolicyManager.lockNow) für "./kiosk.py aus" -->
+<device-admin>
+    <uses-policies>
+        <force-lock />
+    </uses-policies>
+</device-admin>
